@@ -1,0 +1,74 @@
+name: mini_inventory_system
+description: A mini inventory and sales management system.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # واجهات المستخدم
+  cupertino_icons: ^1.0.8
+
+  # إدارة الحالة
+  flutter_bloc: ^8.1.6
+  equatable: ^2.0.5
+
+  # حقن التبعيات
+  get_it: ^7.7.0
+
+  # معالجة الأخطاء
+  dartz: ^0.10.1
+
+  # قاعدة البيانات المحلية
+  sqflite: ^2.3.3+1
+  path: ^1.9.0
+
+  # مسارات الملفات
+  path_provider: ^2.1.2
+
+  # توليد ID فريد
+  uuid: ^4.3.3
+
+  # تنسيق التواريخ والأرقام
+  intl: ^0.19.0
+
+  # تصدير التقارير
+  excel: ^4.0.4
+
+  # حماية التطبيق (بصمة + رمز)
+  local_auth: ^2.2.0
+
+  # رسوم بيانية
+  fl_chart: ^0.69.0
+
+  # PDF
+  pdf: ^3.10.0
+  open_file: ^3.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # قواعد كتابة الكود
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  # ✅ الأصول (الخطوط)
+  assets:
+    - fonts/Cairo-Regular.ttf
+    - fonts/Cairo-Bold.ttf
+
+  # ✅ خط Cairo للغة العربية
+  fonts:
+    - family: Cairo
+      fonts:
+        - asset: fonts/Cairo-Regular.ttf
+        - asset: fonts/Cairo-Bold.ttf
+          weight: 700
